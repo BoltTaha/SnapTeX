@@ -1,0 +1,15 @@
+# SnapTeX
+
+> Python and Streamlit project for converting handwritten notes and equations into LaTeX.
+
+The README describes the workflow and its model dependencies.
+
+## Project sources
+- [Repository README](https://github.com/BoltTaha/SnapTeX#readme)
+- [Portfolio case study](https://muhammadtaha.app/projects/snaptex)
+
+## Author and portfolio
+- [Muhammad Taha (BoltTaha)](https://github.com/BoltTaha): Computer Vision & Video Intelligence Engineer.
+- [Portfolio and professional links](https://muhammadtaha.app/)
+- [Portfolio text index](https://muhammadtaha.app/llms.txt)
+- [Public repository index](https://github.com/BoltTaha/BoltTaha/blob/main/llms.txt)
